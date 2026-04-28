@@ -37,6 +37,7 @@
     "@next/env": "16.2.3",
     "@next/third-parties": "16.2.3",
     "@tailwindcss/postcss": "^4.1.17",
+    "@vercel/speed-insights": "^2.0.0",
     "ahooks": "^3.8.4",
     "ai": "^6.0.21",
     "antd": "6.1.0",
