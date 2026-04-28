@@ -4,6 +4,7 @@ import { auth } from '@/lib/auth'
 import { AntdRegistry } from '@ant-design/nextjs-registry'
 import { Assets, WEBSITE_KEYWORDS, WEBSITE_NAME } from '@cfg'
 import { GoogleAnalytics, GoogleTagManager } from '@next/third-parties/google'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 import type { Metadata } from 'next'
 import { PropsWithChildren } from 'react'
 import { GlobalProvider } from './ctx'
@@ -45,6 +46,7 @@ export default async function RootLayout({ children }: PropsWithChildren) {
         <GlobalProvider session={session}>
           <AntdRegistry>{children}</AntdRegistry>
         </GlobalProvider>
+        <SpeedInsights />
       </body>
     </html>
   )
